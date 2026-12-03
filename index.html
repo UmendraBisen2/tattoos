@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Responsive image gallery with filters and lightbox navigation">
+  <title>UmendraTattoos — Image Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="#"><span>L</span>UmendraTattoos</a>
+    <p>Visual Tattoos from around the world</p>
+    <a class="explore" href="#gallery">Explore ↓</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Tattoos Best Designs · 2026</p>
+        <h1>Umendra <br><em>Designs </em></h1>
+      </div>
+      <p class="intro">Connect with us </p>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="filters" aria-label="Image categories">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="nature">Nature</button>
+        <button class="filter" data-filter="urban">Urban</button>
+        <button class="filter" data-filter="people">People</button>
+        <button class="filter" data-filter="travel">Travel</button>
+        <span id="photoCount">09 photographs</span>
+      </div>
+
+      <div class="gallery-grid">
+        <button class="gallery-item tall" data-category="nature" data-title="Golden Silence" data-place="Tuscany, Italy">
+          <img src="https://github.com/UmendraBisen2/Tattoo-/blob/main/image%20.jpg?raw=true" alt="Golden countryside in Tuscany">
+          <span class="number">01</span><span class="caption"><strong>Golden Silence</strong><small>Tuscany, Italy</small></span><span class="open">↗</span>
+        </button>
+        <button class="gallery-item" data-category="urban" data-title="City Rhythm" data-place="Chicago, USA">
+          <img src="https://github.com/UmendraBisen2/Tattoo-/blob/main/IMG_20250206_084657.jpg?raw=true" alt="Chicago city skyline">
+          <span class="number">02</span><span class="caption"><strong>City Rhythm</strong><small>Chicago, USA</small></span><span class="open">↗</span>
+        </button>
+        <button class="gallery-item" data-category="travel" data-title="Blue Hour" data-place="Maldives">
+          <img src="https://github.com/UmendraBisen2/Tattoo-/blob/main/IMG-20250206-WA0006.jpg?raw=true " alt="Tropical beach in Maldives">
+          <span class="number">03</span><span class="caption"><strong>Blue Hour</strong><small>Maldives</small></span><span class="open">↗</span>
+        </button>
+        <button class="gallery-item tall" data-category="people" data-title="Quiet Gaze" data-place="Lisbon, Portugal">
+          <img src="https://github.com/UmendraBisen2/Tattoo-/blob/main/IMG-20250206-WA0007.jpg?raw=true " alt="Portrait in soft natural light">
+          <span class="number">04</span><span class="caption"><strong>Quiet Gaze</strong><small>Lisbon, Portugal</small></span><span class="open">↗</span>
+        </button>
+        <button class="gallery-item" data-category="nature" data-title="Wild North" data-place="Alberta, Canada">
+          <img src="https://github.com/UmendraBisen2/Tattoo-/blob/main/IMG-20250206-WA0008.jpg?raw=true" alt="Mountain landscape in Alberta">
+          <span class="number">05</span><span class="caption"><strong>Wild North</strong><small>Alberta, Canada</small></span><span class="open">↗</span>
+        </button>
+        <button class="gallery-item tall" data-category="travel" data-title="Into the Mist" data-place="Swiss Alps">
+          <img src="https://github.com/UmendraBisen2/Tattoo-/blob/main/IMG-20250206-WA0003.jpg?raw=true" alt="Misty Swiss Alps">
+          <span class="number">06</span><span class="caption"><strong>Into the Mist</strong><small>Swiss Alps</small></span><span class="open">↗</span>
+        </button>
+        <button class="gallery-item" data-category="urban" data-title="After Dark" data-place="New York, USA">
+          <img src="https://github.com/UmendraBisen2/Tattoo-/blob/main/IMG-20250206-WA0011.jpg?raw=true " alt="New York streets at night">
+          <span class="number">07</span><span class="caption"><strong>After Dark</strong><small>New York, USA</small></span><span class="open">↗</span>
+        </button>
+        <button class="gallery-item" data-category="people" data-title="Soft Light" data-place="Paris, France">
+          <img src=" https://github.com/UmendraBisen2/Tattoo-/blob/main/IMG-20250206-WA0012.jpg?raw=true" alt="Portrait in Paris">
+          <span class="number">08</span><span class="caption"><strong>Soft Light</strong><small>Paris, France</small></span><span class="open">↗</span>
+        </button>
+        <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src=" https://github.com/UmendraBisen2/Tattoo-/blob/main/IMG-20250206-WA0005.jpg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src=" https://github.com/UmendraBisen2/Tattoo-/blob/main/IMG-20250206-WA0017.jpg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/Tattoo-/blob/main/IMG_20250206_084839.jpg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+        <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/Tattoo-/blob/main/IMG-20250206-WA0002.jpg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+
+
+
+
+
+
+
+
+
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/1.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src=" https://github.com/UmendraBisen2/tattoos/blob/main/0.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/2.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/3.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/4.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/5.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src=" https://github.com/UmendraBisen2/tattoos/blob/main/6.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/7.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/8.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/9.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/12.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/13.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+<button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/1.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/16.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/17.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/18.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/19.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/20.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/21.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+
+
+
+
+          <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/22.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/23.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/24.jpeg?raw=true" alt="Desert landscape in Utah">
+
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/25.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/26.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/27.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/28.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/29.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/30.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+
+
+
+
+
+
+
+
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/31.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/32.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/33.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/34.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/35.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/36.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/37.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/38.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/39.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/40.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/41.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/42.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+
+
+
+
+
+
+
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/43.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/45.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/46.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/47.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/48.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+        
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/49.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/50.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/51.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/52.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/53.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+
+
+
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/54.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/55.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/56.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/57.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/58.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+
+
+
+
+
+        
+
+
+
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/59.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/60.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/61.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/62.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/63.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+
+
+
+
+        
+
+        
+
+
+
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/64.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/65.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/67.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/68.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+    
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/69.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/70.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/71.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/72.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+        
+         <button class="gallery-item" data-category="nature" data-title="Desert Lines" data-place="Utah, USA">
+          <img src="https://github.com/UmendraBisen2/tattoos/blob/main/73.jpeg?raw=true" alt="Desert landscape in Utah">
+          <span class="number">09</span><span class="caption"><strong>Desert Lines</strong><small>Utah, USA</small></span><span class="open">↗</span>
+        </button>
+
+
+
+
+
+
+
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Umendra© 2026</span><em>Tattoo makes the moment infinite.</em><a href="#">Back to top ↑</a></footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <button class="close" aria-label="Close lightbox">×</button>
+    <button class="nav prev" aria-label="Previous image">←</button>
+    <figure><img id="lightboxImage" src="" alt=""><figcaption><span id="position"></span><div><h2 id="lightboxTitle"></h2><p id="lightboxPlace"></p></div></figcaption></figure>
+    <button class="nav next" aria-label="Next image">→</button>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
